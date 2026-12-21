@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fast Downloader</title>
+</head>
+<body>
+  <main>
+    <h1 id="title">داونلۆدەری خێرا</h1>
+    <input id="urlInput" type="url" placeholder="لینک دابنێ..." />
+    <button id="btn" type="button">پشکنین</button>
+    <p id="status"></p>
+  </main>
+  <script>
+    document.getElementById("btn").addEventListener("click", () => {
+      const val = document.getElementById("urlInput").value.trim();
+      document.getElementById("status").textContent = val ? "لینک وەرگیرا: " + val : "تکایە لینکێک بنووسە.";
+    });
+  </script>
+</body>
+</html>
